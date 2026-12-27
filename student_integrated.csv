@@ -1,0 +1,361 @@
+"NIS","Jenis_Kelamin","Kelas","Kehadiran_Persen","Jam_Belajar_Per_Minggu","Ikut_Bimbel","Akses_Internet_Rumah","Rata_Tugas_Smt1","Rata_UTS_Smt1","Rata_Akhir_Smt1","Status_Smt2","Rerata_Nilai_Tugas","Rerata_Nilai_UTS","Rerata_Nilai_UAS","Rerata_Nilai_Akhir","Kelompok_Jam_Belajar","Kategori_Kehadiran","Rerata_Nilai_Smt1"
+"S2401","P","VII-1",89,4,"Ya","Ya",87.2,82.2,83.2,"Aman",87.2,82.2,81,83.22,"Rendah","Sedang",83.405
+"S2402","L","VII-1",96,13,"Ya","Ya",84.8,82,82,"Aman",84.8,82,79.8,81.96,"Tinggi","Tinggi",82.14
+"S2403","L","VII-1",88,8,"Ya","Ya",79.6,79.2,76.4,"Perlu Pendampingan",79.6,79.2,71.8,76.36,"Sedang","Sedang",76.74
+"S2404","P","VII-1",100,1,"Tidak","Ya",81.4,78.8,77.7,"Aman",81.4,78.8,74,77.66,"Rendah","Tinggi",77.965
+"S2405","L","VII-1",91,5,"Ya","Ya",82,74.4,77.6,"Aman",82,74.4,76.8,77.64,"Sedang","Tinggi",77.71
+"S2406","L","VII-1",93,11,"Ya","Tidak",88.6,90,86.2,"Aman",88.6,90,81.6,86.22,"Tinggi","Tinggi",86.605
+"S2407","L","VII-1",95,4,"Tidak","Tidak",82.6,80.4,80.2,"Perlu Pendampingan",82.6,80.4,78.2,80.18,"Rendah","Tinggi",80.345
+"S2408","L","VII-1",82,11,"Tidak","Ya",82,80.2,79.7,"Aman",82,80.2,77.6,79.7,"Tinggi","Sedang",79.875
+"S2409","P","VII-1",89,3,"Tidak","Ya",71.4,70.2,69,"Perlu Pendampingan",71.4,70.2,66.4,69.04,"Rendah","Sedang",69.26
+"S2410","L","VII-1",100,7,"Ya","Ya",86.6,91.4,89.7,"Aman",86.6,91.4,90.8,89.72,"Sedang","Tinggi",89.63
+"S2411","P","VII-1",90,8,"Ya","Ya",82.6,80.2,79.5,"Perlu Pendampingan",82.6,80.2,76.6,79.48,"Sedang","Tinggi",79.72
+"S2412","P","VII-1",98,1,"Tidak","Ya",73,71.4,71.5,"Perlu Pendampingan",73,71.4,70.4,71.48,"Rendah","Tinggi",71.57
+"S2413","P","VII-1",95,8,"Tidak","Ya",77.2,72.2,75,"Perlu Pendampingan",77.2,72.2,75.4,74.98,"Sedang","Tinggi",74.945
+"S2414","P","VII-1",79,1,"Ya","Tidak",76.4,72,73.2,"Aman",76.4,72,71.8,73.24,"Rendah","Sedang",73.36
+"S2415","P","VII-1",94,7,"Ya","Ya",79.8,76.4,74.2,"Aman",79.8,76.4,68.4,74.22,"Sedang","Tinggi",74.705
+"S2416","L","VII-1",83,11,"Tidak","Ya",76.6,71,72.4,"Perlu Pendampingan",76.6,71,70.4,72.44,"Tinggi","Sedang",72.61
+"S2417","P","VII-1",92,4,"Ya","Ya",79.4,75.4,77.8,"Aman",79.4,75.4,78.4,77.8,"Rendah","Tinggi",77.75
+"S2418","P","VII-1",88,7,"Tidak","Ya",87.8,77.2,80.8,"Aman",87.8,77.2,78.2,80.78,"Sedang","Sedang",80.995
+"S2419","L","VII-1",90,5,"Tidak","Ya",77,74.2,71,"Perlu Pendampingan",77,74.2,64.2,71.04,"Sedang","Tinggi",71.61
+"S2420","L","VII-1",90,10,"Ya","Ya",86.2,75.6,80.1,"Aman",86.2,75.6,78.8,80.06,"Tinggi","Tinggi",80.165
+"S2421","L","VII-1",91,9,"Tidak","Ya",87,84.6,85.4,"Aman",87,84.6,84.8,85.4,"Tinggi","Tinggi",85.45
+"S2422","P","VII-1",87,11,"Tidak","Ya",84.6,77,82.5,"Aman",84.6,77,85,82.48,"Tinggi","Sedang",82.27
+"S2423","P","VII-1",82,8,"Ya","Ya",79.2,72.2,75.2,"Aman",79.2,72.2,74.4,75.18,"Sedang","Sedang",75.245
+"S2424","P","VII-1",84,4,"Tidak","Ya",78.2,76.8,76.5,"Perlu Pendampingan",78.2,76.8,75,76.5,"Rendah","Sedang",76.625
+"S2425","L","VII-1",95,4,"Ya","Ya",84.4,80.4,81.6,"Aman",84.4,80.4,80.4,81.6,"Rendah","Tinggi",81.7
+"S2426","P","VII-1",100,1,"Ya","Ya",79.8,74,74.1,"Aman",79.8,74,70,74.14,"Rendah","Tinggi",74.485
+"S2427","P","VII-1",91,5,"Tidak","Ya",74,71.4,72,"Perlu Pendampingan",74,71.4,71,72.02,"Sedang","Tinggi",72.105
+"S2428","P","VII-1",95,6,"Tidak","Ya",88.4,80,83.5,"Aman",88.4,80,82.4,83.48,"Sedang","Tinggi",83.57
+"S2429","L","VII-1",96,7,"Tidak","Ya",89.8,86.4,86.6,"Aman",89.8,86.4,84.4,86.62,"Sedang","Tinggi",86.805
+"S2430","P","VII-1",82,5,"Ya","Ya",84.4,80.4,81.8,"Aman",84.4,80.4,80.8,81.76,"Sedang","Sedang",81.84
+"S2431","P","VII-2",79,4,"Ya","Ya",78.6,68.8,71.8,"Perlu Pendampingan",78.6,68.8,69,71.82,"Rendah","Sedang",72.055
+"S2432","P","VII-2",90,7,"Tidak","Ya",78.8,78,76.4,"Perlu Pendampingan",78.8,78,73.4,76.4,"Sedang","Tinggi",76.65
+"S2433","P","VII-2",79,6,"Tidak","Ya",75.6,69.4,72.1,"Perlu Pendampingan",75.6,69.4,71.4,72.06,"Sedang","Sedang",72.115
+"S2434","L","VII-2",88,1,"Tidak","Ya",82.4,77.6,76.8,"Aman",82.4,77.6,72,76.8,"Rendah","Sedang",77.2
+"S2435","L","VII-2",81,3,"Ya","Tidak",79,81,79,"Aman",79,81,77.4,78.96,"Rendah","Sedang",79.09
+"S2436","L","VII-2",86,4,"Ya","Tidak",78.2,81.8,77.4,"Aman",78.2,81.8,73.6,77.44,"Rendah","Sedang",77.76
+"S2437","L","VII-2",85,6,"Ya","Ya",84,80.4,81.1,"Aman",84,80.4,79.4,81.08,"Sedang","Sedang",81.22
+"S2438","L","VII-2",93,9,"Tidak","Ya",77,79,75.2,"Perlu Pendampingan",77,79,71,75.2,"Tinggi","Tinggi",75.55
+"S2439","L","VII-2",86,9,"Ya","Ya",81,79.4,78.7,"Aman",81,79.4,76.4,78.68,"Tinggi","Sedang",78.87
+"S2440","L","VII-2",83,3,"Ya","Ya",87.8,81.4,80.4,"Aman",87.8,81.4,74.2,80.44,"Rendah","Sedang",80.96
+"S2441","P","VII-2",90,16,"Tidak","Ya",84.8,77.8,79.9,"Aman",84.8,77.8,77.8,79.9,"Tinggi","Tinggi",80.075
+"S2442","P","VII-2",100,12,"Ya","Ya",90.8,91.8,85.6,"Aman",90.8,91.8,77,85.58,"Tinggi","Tinggi",86.295
+"S2443","L","VII-2",93,14,"Tidak","Ya",91,81.8,88.2,"Aman",91,81.8,91,88.24,"Tinggi","Tinggi",88.01
+"S2444","L","VII-2",78,1,"Tidak","Ya",78.4,71,72.3,"Perlu Pendampingan",78.4,71,68.6,72.26,"Rendah","Sedang",72.565
+"S2445","L","VII-2",91,8,"Ya","Ya",84,81,81,"Aman",84,81,78.8,81.02,"Sedang","Tinggi",81.205
+"S2446","P","VII-2",100,8,"Tidak","Tidak",80.8,79.6,78.9,"Aman",80.8,79.6,77,78.92,"Sedang","Tinggi",79.08
+"S2447","P","VII-2",91,5,"Ya","Ya",72.6,65.2,69.9,"Perlu Pendampingan",72.6,65.2,71.4,69.9,"Sedang","Tinggi",69.775
+"S2448","L","VII-2",98,12,"Tidak","Ya",82.2,78.6,79,"Aman",82.2,78.6,76.8,78.96,"Tinggi","Tinggi",79.14
+"S2449","L","VII-2",97,6,"Tidak","Tidak",82.6,80.2,78.6,"Aman",82.6,80.2,74.4,78.6,"Sedang","Tinggi",78.95
+"S2450","L","VII-2",97,8,"Ya","Ya",84.2,82,83.1,"Aman",84.2,82,83.2,83.14,"Sedang","Tinggi",83.135
+"S2451","P","VII-2",96,5,"Tidak","Ya",81.8,78.2,78.9,"Aman",81.8,78.2,77.2,78.88,"Sedang","Tinggi",79.02
+"S2452","L","VII-2",92,5,"Ya","Ya",83.4,82.2,82.8,"Aman",83.4,82.2,82.8,82.8,"Sedang","Tinggi",82.8
+"S2453","L","VII-2",89,1,"Tidak","Tidak",74.2,69.8,70,"Perlu Pendampingan",74.2,69.8,67,70,"Rendah","Sedang",70.25
+"S2454","L","VII-2",88,5,"Ya","Ya",74.2,64.6,70.4,"Perlu Pendampingan",74.2,64.6,72,70.44,"Sedang","Sedang",70.31
+"S2455","L","VII-2",91,2,"Tidak","Ya",79.2,74.4,75.5,"Aman",79.2,74.4,73.6,75.52,"Rendah","Tinggi",75.68
+"S2456","P","VII-2",93,3,"Tidak","Ya",89.6,82.2,85.9,"Aman",89.6,82.2,85.8,85.86,"Rendah","Tinggi",85.865
+"S2457","L","VII-2",82,10,"Ya","Ya",81,84.6,81.9,"Aman",81,84.6,80.6,81.92,"Tinggi","Sedang",82.03
+"S2458","L","VII-2",88,8,"Tidak","Ya",78.8,72.6,72.1,"Aman",78.8,72.6,66.8,72.14,"Sedang","Sedang",72.585
+"S2459","P","VII-2",90,8,"Tidak","Ya",87.6,81.2,82.4,"Aman",87.6,81.2,79.4,82.4,"Sedang","Tinggi",82.65
+"S2460","L","VII-2",91,7,"Ya","Ya",87.6,83.4,85.3,"Aman",87.6,83.4,85,85.3,"Sedang","Tinggi",85.325
+"S2461","P","VII-3",88,7,"Tidak","Tidak",72.8,61.4,68.5,"Perlu Pendampingan",72.8,61.4,70.6,68.5,"Sedang","Sedang",68.325
+"S2462","L","VII-3",95,7,"Tidak","Ya",81,77.8,77.6,"Aman",81,77.8,74.8,77.56,"Sedang","Tinggi",77.79
+"S2463","P","VII-3",89,3,"Tidak","Ya",80.8,84,80.6,"Aman",80.8,84,77.8,80.56,"Rendah","Sedang",80.79
+"S2464","P","VII-3",88,5,"Tidak","Ya",78.8,77.4,77.9,"Aman",78.8,77.4,77.6,77.9,"Sedang","Sedang",77.925
+"S2465","P","VII-3",83,12,"Ya","Tidak",79.8,80.2,76,"Aman",79.8,80.2,70,76,"Tinggi","Sedang",76.5
+"S2466","P","VII-3",85,4,"Ya","Ya",76.4,76,74.4,"Perlu Pendampingan",76.4,76,71.8,74.44,"Rendah","Sedang",74.66
+"S2467","P","VII-3",91,5,"Tidak","Ya",80,65,73.3,"Perlu Pendampingan",80,65,74.4,73.26,"Sedang","Tinggi",73.165
+"S2468","P","VII-3",91,2,"Tidak","Ya",70,74.2,70.5,"Perlu Pendampingan",70,74.2,68.2,70.54,"Rendah","Tinggi",70.735
+"S2469","L","VII-3",78,1,"Tidak","Ya",72.8,72.6,73.2,"Perlu Pendampingan",72.8,72.6,74,73.22,"Rendah","Sedang",73.155
+"S2470","L","VII-3",96,8,"Tidak","Ya",84.4,77.2,74.6,"Perlu Pendampingan",84.4,77.2,65.2,74.56,"Sedang","Tinggi",75.34
+"S2471","L","VII-3",86,3,"Ya","Ya",79.4,75,76.6,"Perlu Pendampingan",79.4,75,75.6,76.56,"Rendah","Sedang",76.64
+"S2472","P","VII-3",85,10,"Tidak","Ya",78.8,72.2,74,"Perlu Pendampingan",78.8,72.2,71.8,74.02,"Tinggi","Sedang",74.205
+"S2473","P","VII-3",97,13,"Tidak","Ya",85.8,82.2,84.6,"Aman",85.8,82.2,85.4,84.56,"Tinggi","Tinggi",84.49
+"S2474","P","VII-3",97,7,"Ya","Ya",85.8,78.4,79.4,"Aman",85.8,78.4,75.4,79.42,"Sedang","Tinggi",79.755
+"S2475","P","VII-3",86,3,"Tidak","Ya",75.8,72.4,72.5,"Perlu Pendampingan",75.8,72.4,70.2,72.54,"Rendah","Sedang",72.735
+"S2476","L","VII-3",88,12,"Tidak","Ya",77.4,75.2,71.9,"Perlu Pendampingan",77.4,75.2,65.2,71.86,"Tinggi","Sedang",72.415
+"S2477","L","VII-3",83,10,"Ya","Tidak",81.4,78.6,80.3,"Aman",81.4,78.6,80.8,80.32,"Tinggi","Sedang",80.28
+"S2478","P","VII-3",95,3,"Ya","Ya",84.6,80,80.3,"Aman",84.6,80,77.4,80.34,"Rendah","Tinggi",80.585
+"S2479","L","VII-3",95,10,"Ya","Ya",83.6,84.8,81,"Aman",83.6,84.8,76.2,81,"Tinggi","Tinggi",81.4
+"S2480","L","VII-3",87,3,"Tidak","Ya",80.6,81.2,79.4,"Aman",80.6,81.2,77.2,79.42,"Rendah","Sedang",79.605
+"S2481","L","VII-3",98,6,"Tidak","Ya",84.6,78.8,81.3,"Aman",84.6,78.8,80.6,81.26,"Sedang","Tinggi",81.315
+"S2482","P","VII-3",96,5,"Tidak","Tidak",91.8,82.8,86.4,"Aman",91.8,82.8,85,86.38,"Sedang","Tinggi",86.495
+"S2483","L","VII-3",89,10,"Tidak","Ya",85.2,81.8,81.9,"Aman",85.2,81.8,79.4,81.86,"Tinggi","Sedang",82.065
+"S2484","L","VII-3",94,4,"Tidak","Ya",82.6,69.4,76.9,"Aman",82.6,69.4,78.2,76.88,"Rendah","Tinggi",76.77
+"S2485","L","VII-3",80,11,"Ya","Ya",79.4,74.8,74.9,"Aman",79.4,74.8,71.6,74.9,"Tinggi","Sedang",75.175
+"S2486","L","VII-3",88,5,"Tidak","Ya",77,74,72.5,"Perlu Pendampingan",77,74,68,72.5,"Sedang","Sedang",72.875
+"S2487","L","VII-3",92,6,"Tidak","Ya",89.2,85.8,85.1,"Aman",89.2,85.8,81.6,85.14,"Sedang","Tinggi",85.435
+"S2488","P","VII-3",90,2,"Tidak","Ya",78.8,68,71.8,"Perlu Pendampingan",78.8,68,69.4,71.8,"Rendah","Tinggi",72
+"S2489","L","VII-3",100,7,"Tidak","Ya",91.8,90.8,90.7,"Aman",91.8,90.8,89.8,90.7,"Sedang","Tinggi",90.775
+"S2490","L","VII-3",92,8,"Tidak","Tidak",77.8,73.8,73.6,"Perlu Pendampingan",77.8,73.8,70.4,73.64,"Sedang","Tinggi",73.91
+"S2491","P","VII-4",92,13,"Ya","Ya",89.2,82.6,85.7,"Aman",89.2,82.6,85.4,85.7,"Tinggi","Tinggi",85.725
+"S2492","L","VII-4",82,8,"Tidak","Ya",74.8,80,75.9,"Perlu Pendampingan",74.8,80,73.6,75.88,"Sedang","Sedang",76.07
+"S2493","L","VII-4",89,7,"Tidak","Ya",82.2,74.4,75.5,"Perlu Pendampingan",82.2,74.4,71.2,75.46,"Sedang","Sedang",75.815
+"S2494","P","VII-4",85,6,"Tidak","Ya",76,70.4,72.1,"Perlu Pendampingan",76,70.4,70.4,72.08,"Sedang","Sedang",72.22
+"S2495","P","VII-4",100,7,"Tidak","Tidak",81.8,79.4,80.9,"Aman",81.8,79.4,81.4,80.92,"Sedang","Tinggi",80.88
+"S2496","L","VII-4",88,5,"Ya","Ya",85.4,81.6,81.7,"Aman",85.4,81.6,79,81.7,"Sedang","Sedang",81.925
+"S2497","L","VII-4",91,4,"Ya","Ya",80.8,78.4,78.5,"Aman",80.8,78.4,76.8,78.48,"Rendah","Tinggi",78.62
+"S2498","P","VII-4",97,6,"Tidak","Ya",87,82.4,85.4,"Aman",87,82.4,86.4,85.38,"Sedang","Tinggi",85.295
+"S2499","P","VII-4",94,9,"Tidak","Ya",94.4,91,89.6,"Aman",94.4,91,85,89.62,"Tinggi","Tinggi",90.005
+"S2500","P","VII-4",82,8,"Tidak","Ya",84.6,83.4,82.8,"Aman",84.6,83.4,81,82.8,"Sedang","Sedang",82.95
+"S2501","L","VII-4",94,5,"Tidak","Tidak",81.2,76.8,78.6,"Perlu Pendampingan",81.2,76.8,78,78.6,"Sedang","Tinggi",78.65
+"S2502","P","VII-4",94,9,"Tidak","Ya",79.6,76,77.7,"Aman",79.6,76,77.6,77.72,"Tinggi","Tinggi",77.73
+"S2503","L","VII-4",89,4,"Tidak","Ya",76.6,73,74.2,"Perlu Pendampingan",76.6,73,73.4,74.24,"Rendah","Sedang",74.31
+"S2504","L","VII-4",93,3,"Tidak","Ya",73.6,72.4,71.3,"Perlu Pendampingan",73.6,72.4,68.8,71.32,"Rendah","Tinggi",71.53
+"S2505","L","VII-4",91,10,"Ya","Ya",84.2,85,84.4,"Aman",84.2,85,84,84.36,"Tinggi","Tinggi",84.39
+"S2506","L","VII-4",82,4,"Tidak","Tidak",69.6,73.8,69.7,"Perlu Pendampingan",69.6,73.8,66.6,69.66,"Rendah","Sedang",69.915
+"S2507","P","VII-4",87,2,"Ya","Ya",79.8,81,78.3,"Aman",79.8,81,75.2,78.32,"Rendah","Sedang",78.58
+"S2508","L","VII-4",90,3,"Tidak","Ya",79.4,74.6,75,"Perlu Pendampingan",79.4,74.6,72,75,"Rendah","Tinggi",75.25
+"S2509","P","VII-4",86,4,"Tidak","Tidak",82,71.8,75.9,"Perlu Pendampingan",82,71.8,74.4,75.9,"Rendah","Sedang",76.025
+"S2510","L","VII-4",93,7,"Ya","Tidak",88.2,87.6,84.5,"Aman",88.2,87.6,79.4,84.5,"Sedang","Tinggi",84.925
+"S2511","L","VII-4",96,9,"Ya","Ya",77.4,74.4,74.8,"Perlu Pendampingan",77.4,74.4,73.2,74.82,"Tinggi","Tinggi",74.955
+"S2512","P","VII-4",92,4,"Tidak","Tidak",76.2,71,74.6,"Aman",76.2,71,76,74.56,"Rendah","Tinggi",74.44
+"S2513","P","VII-4",88,6,"Ya","Ya",83.4,75.4,77.6,"Aman",83.4,75.4,74.8,77.56,"Sedang","Sedang",77.79
+"S2514","P","VII-4",98,6,"Ya","Ya",86,86.6,84.3,"Aman",86,86.6,81.4,84.34,"Sedang","Tinggi",84.585
+"S2515","P","VII-4",91,15,"Ya","Ya",93.2,83,87,"Aman",93.2,83,85.4,87.02,"Tinggi","Tinggi",87.155
+"S2516","L","VII-4",92,5,"Tidak","Ya",79,77.4,78,"Aman",79,77.4,77.6,77.96,"Sedang","Tinggi",77.99
+"S2517","P","VII-4",85,3,"Tidak","Tidak",75.2,73.6,73,"Perlu Pendampingan",75.2,73.6,71,73.04,"Rendah","Sedang",73.21
+"S2518","L","VII-4",89,2,"Ya","Tidak",87.8,83.4,83.8,"Aman",87.8,83.4,81.2,83.84,"Rendah","Sedang",84.06
+"S2519","L","VII-4",96,1,"Ya","Ya",82,78.6,79.5,"Aman",82,78.6,78.4,79.54,"Rendah","Tinggi",79.635
+"S2520","P","VII-4",94,2,"Ya","Ya",89.8,83.8,86.4,"Aman",89.8,83.8,85.8,86.4,"Rendah","Tinggi",86.45
+"S2521","P","VIII-1",89,9,"Tidak","Tidak",74.2,71.6,74.5,"Perlu Pendampingan",74.2,71.6,76.8,74.46,"Tinggi","Sedang",74.265
+"S2522","P","VIII-1",90,10,"Ya","Ya",81,78.2,74.2,"Perlu Pendampingan",81,78.2,66.2,74.24,"Tinggi","Tinggi",74.91
+"S2523","P","VIII-1",91,9,"Tidak","Ya",84.2,82.2,81.5,"Perlu Pendampingan",84.2,82.2,79,81.52,"Tinggi","Tinggi",81.73
+"S2524","L","VIII-1",84,5,"Tidak","Ya",82.8,71.6,77.2,"Perlu Pendampingan",82.8,71.6,77.2,77.2,"Sedang","Sedang",77.2
+"S2525","P","VIII-1",89,9,"Tidak","Ya",86,81.6,81.3,"Aman",86,81.6,77.6,81.32,"Tinggi","Sedang",81.63
+"S2526","L","VIII-1",87,3,"Ya","Ya",81.2,74.4,76.8,"Perlu Pendampingan",81.2,74.4,75.2,76.76,"Rendah","Sedang",76.89
+"S2527","L","VIII-1",82,2,"Ya","Ya",71.4,73.8,69.7,"Perlu Pendampingan",71.4,73.8,65.4,69.72,"Rendah","Sedang",70.08
+"S2528","L","VIII-1",91,5,"Ya","Ya",69.8,68,70.3,"Perlu Pendampingan",69.8,68,72.4,70.3,"Sedang","Tinggi",70.125
+"S2529","L","VIII-1",89,5,"Tidak","Ya",81.6,79.4,80.4,"Aman",81.6,79.4,80.2,80.38,"Sedang","Sedang",80.395
+"S2530","P","VIII-1",81,10,"Ya","Ya",87.2,80.8,82.9,"Aman",87.2,80.8,81.2,82.88,"Tinggi","Sedang",83.02
+"S2531","L","VIII-1",85,8,"Ya","Tidak",80,73.4,74.8,"Perlu Pendampingan",80,73.4,72,74.82,"Sedang","Sedang",75.055
+"S2532","P","VIII-1",89,4,"Tidak","Tidak",77.8,69.2,73,"Perlu Pendampingan",77.8,69.2,72.2,72.98,"Rendah","Sedang",73.045
+"S2533","L","VIII-1",73,4,"Tidak","Ya",71.6,67.8,70,"Perlu Pendampingan",71.6,67.8,70.4,69.98,"Rendah","Rendah",69.945
+"S2534","L","VIII-1",91,7,"Tidak","Tidak",86.2,81.6,86.6,"Aman",86.2,81.6,90.6,86.58,"Sedang","Tinggi",86.245
+"S2535","L","VIII-1",92,6,"Tidak","Tidak",81.8,75.8,82.3,"Aman",81.8,75.8,87.6,82.32,"Sedang","Tinggi",81.88
+"S2536","L","VIII-1",94,8,"Ya","Ya",89.6,80.2,83.7,"Aman",89.6,80.2,82,83.74,"Sedang","Tinggi",83.885
+"S2537","P","VIII-1",86,6,"Tidak","Ya",80.4,73.2,76.3,"Aman",80.4,73.2,75.6,76.32,"Sedang","Sedang",76.38
+"S2538","P","VIII-1",81,10,"Tidak","Ya",77.4,73.8,75.1,"Aman",77.4,73.8,74.4,75.12,"Tinggi","Sedang",75.18
+"S2539","P","VIII-1",94,3,"Ya","Ya",84.6,89.2,87.7,"Aman",84.6,89.2,89,87.74,"Rendah","Tinggi",87.635
+"S2540","L","VIII-1",82,4,"Tidak","Ya",65.4,64,63.6,"Perlu Pendampingan",65.4,64,62,63.62,"Rendah","Sedang",63.755
+"S2541","L","VIII-1",93,3,"Tidak","Ya",86,74.8,77.4,"Aman",86,74.8,73,77.44,"Rendah","Tinggi",77.81
+"S2542","P","VIII-1",86,4,"Tidak","Ya",73,68.8,68.5,"Perlu Pendampingan",73,68.8,64.8,68.46,"Rendah","Sedang",68.765
+"S2543","P","VIII-1",84,4,"Tidak","Tidak",77,74,74.7,"Perlu Pendampingan",77,74,73.6,74.74,"Rendah","Sedang",74.835
+"S2544","L","VIII-1",92,3,"Tidak","Tidak",80.4,72.8,74.8,"Aman",80.4,72.8,72.2,74.84,"Rendah","Tinggi",75.06
+"S2545","L","VIII-1",97,1,"Ya","Ya",81.2,75.2,76.6,"Perlu Pendampingan",81.2,75.2,74.2,76.6,"Rendah","Tinggi",76.8
+"S2546","P","VIII-1",89,4,"Tidak","Tidak",75.2,72.4,74.4,"Perlu Pendampingan",75.2,72.4,75.2,74.36,"Rendah","Sedang",74.29
+"S2547","P","VIII-1",89,10,"Tidak","Ya",77.2,71.2,75.2,"Perlu Pendampingan",77.2,71.2,76.8,75.24,"Tinggi","Sedang",75.11
+"S2548","P","VIII-1",80,10,"Ya","Ya",79.2,74,75.1,"Perlu Pendampingan",79.2,74,72.8,75.08,"Tinggi","Sedang",75.27
+"S2549","P","VIII-1",95,7,"Tidak","Ya",79.8,77.4,77.6,"Aman",79.8,77.4,76.2,77.64,"Sedang","Tinggi",77.76
+"S2550","P","VIII-1",90,7,"Tidak","Ya",74.8,77.6,75.5,"Aman",74.8,77.6,74.4,75.48,"Sedang","Tinggi",75.57
+"S2551","P","VIII-2",88,4,"Tidak","Ya",83.8,81.8,83.4,"Aman",83.8,81.8,84.4,83.44,"Rendah","Sedang",83.36
+"S2552","P","VIII-2",98,2,"Tidak","Tidak",92.8,79.8,86.5,"Aman",92.8,79.8,86.8,86.5,"Rendah","Tinggi",86.475
+"S2553","L","VIII-2",81,7,"Tidak","Ya",79.4,73.2,76.8,"Aman",79.4,73.2,77.6,76.82,"Sedang","Sedang",76.755
+"S2554","L","VIII-2",87,8,"Tidak","Ya",81.2,71.6,75.5,"Aman",81.2,71.6,74.2,75.52,"Sedang","Sedang",75.63
+"S2555","L","VIII-2",90,6,"Ya","Ya",85.2,83.4,84,"Aman",85.2,83.4,83.6,84.02,"Sedang","Tinggi",84.055
+"S2556","P","VIII-2",88,15,"Ya","Ya",86,81.4,84.9,"Aman",86,81.4,86.8,84.94,"Tinggi","Sedang",84.785
+"S2557","L","VIII-2",75,16,"Tidak","Ya",85.6,79.2,80,"Aman",85.6,79.2,76.4,80,"Tinggi","Sedang",80.3
+"S2558","L","VIII-2",92,5,"Tidak","Ya",71.4,64,67.9,"Perlu Pendampingan",71.4,64,68.2,67.9,"Sedang","Tinggi",67.875
+"S2559","L","VIII-2",90,8,"Tidak","Ya",77.6,70.6,74.2,"Perlu Pendampingan",77.6,70.6,74.4,74.22,"Sedang","Tinggi",74.205
+"S2560","L","VIII-2",96,6,"Tidak","Ya",80.8,70.8,73.6,"Perlu Pendampingan",80.8,70.8,70.2,73.56,"Sedang","Tinggi",73.84
+"S2561","P","VIII-2",100,20,"Ya","Ya",81.4,83.2,82.9,"Aman",81.4,83.2,83.8,82.9,"Tinggi","Tinggi",82.825
+"S2562","L","VIII-2",89,8,"Tidak","Ya",84,83.8,80.8,"Aman",84,83.8,76.2,80.82,"Sedang","Sedang",81.205
+"S2563","L","VIII-2",92,14,"Ya","Ya",88.6,83.6,85.6,"Aman",88.6,83.6,84.8,85.58,"Tinggi","Tinggi",85.645
+"S2564","P","VIII-2",92,8,"Tidak","Tidak",88,79.2,80.1,"Aman",88,79.2,74.8,80.08,"Sedang","Tinggi",80.52
+"S2565","L","VIII-2",91,1,"Tidak","Ya",86.4,83.6,82.4,"Aman",86.4,83.6,78.4,82.36,"Rendah","Tinggi",82.69
+"S2566","L","VIII-2",89,10,"Tidak","Ya",84.4,77.6,79.9,"Aman",84.4,77.6,78.2,79.88,"Tinggi","Sedang",80.02
+"S2567","L","VIII-2",92,3,"Tidak","Ya",81,68.4,74,"Aman",81,68.4,73,74.02,"Rendah","Tinggi",74.105
+"S2568","L","VIII-2",97,5,"Ya","Ya",78.6,76.6,77.6,"Aman",78.6,76.6,77.6,77.6,"Sedang","Tinggi",77.6
+"S2569","L","VIII-2",85,9,"Tidak","Ya",69.8,60.8,64.1,"Perlu Pendampingan",69.8,60.8,62.4,64.14,"Tinggi","Sedang",64.285
+"S2570","L","VIII-2",100,11,"Ya","Ya",92.6,85,87.4,"Aman",92.6,85,85.4,87.44,"Tinggi","Tinggi",87.61
+"S2571","P","VIII-2",93,7,"Ya","Ya",83.6,76.2,78.6,"Aman",83.6,76.2,76.6,78.58,"Sedang","Tinggi",78.745
+"S2572","P","VIII-2",92,4,"Tidak","Ya",74.8,68,71.5,"Aman",74.8,68,71.6,71.48,"Rendah","Tinggi",71.47
+"S2573","P","VIII-2",77,4,"Tidak","Ya",73.2,65.8,68.7,"Perlu Pendampingan",73.2,65.8,67.4,68.66,"Rendah","Sedang",68.765
+"S2574","L","VIII-2",90,13,"Ya","Tidak",83.4,76.6,79.3,"Aman",83.4,76.6,78.2,79.28,"Tinggi","Tinggi",79.37
+"S2575","P","VIII-2",84,8,"Tidak","Ya",76.6,76.6,73.2,"Perlu Pendampingan",76.6,76.6,68,73.16,"Sedang","Sedang",73.59
+"S2576","P","VIII-2",93,7,"Ya","Ya",86,82.8,80.8,"Aman",86,82.8,75.4,80.8,"Sedang","Tinggi",81.25
+"S2577","L","VIII-2",96,3,"Ya","Ya",79.2,75.8,76.6,"Aman",79.2,75.8,75.2,76.58,"Rendah","Tinggi",76.695
+"S2578","P","VIII-2",97,7,"Tidak","Tidak",89,88.4,87.3,"Aman",89,88.4,85.2,87.3,"Sedang","Tinggi",87.475
+"S2579","P","VIII-2",89,4,"Tidak","Tidak",81.2,79.4,77.7,"Perlu Pendampingan",81.2,79.4,73.8,77.7,"Rendah","Sedang",78.025
+"S2580","P","VIII-2",90,8,"Ya","Ya",82.2,82,81.7,"Aman",82.2,82,81,81.66,"Sedang","Tinggi",81.715
+"S2581","L","VIII-3",93,7,"Ya","Ya",82,78.4,77.2,"Perlu Pendampingan",82,78.4,72.6,77.16,"Sedang","Tinggi",77.54
+"S2582","P","VIII-3",77,5,"Tidak","Tidak",70,69,68.7,"Perlu Pendampingan",70,69,67.6,68.74,"Sedang","Sedang",68.835
+"S2583","L","VIII-3",87,6,"Tidak","Ya",86.6,82,81.5,"Aman",86.6,82,77.4,81.54,"Sedang","Sedang",81.885
+"S2584","L","VIII-3",87,12,"Tidak","Ya",80,78.8,79.2,"Aman",80,78.8,78.8,79.16,"Tinggi","Sedang",79.19
+"S2585","L","VIII-3",93,6,"Tidak","Tidak",79.8,77.8,79.2,"Aman",79.8,77.8,79.8,79.2,"Sedang","Tinggi",79.15
+"S2586","P","VIII-3",87,12,"Ya","Tidak",86.4,84.4,83.6,"Aman",86.4,84.4,81,83.64,"Tinggi","Sedang",83.86
+"S2587","L","VIII-3",94,6,"Tidak","Ya",82.8,78.4,78.6,"Perlu Pendampingan",82.8,78.4,75.6,78.6,"Sedang","Tinggi",78.85
+"S2588","P","VIII-3",89,4,"Ya","Ya",82.2,78,78.6,"Aman",82.2,78,76.4,78.62,"Rendah","Sedang",78.805
+"S2589","P","VIII-3",95,8,"Tidak","Ya",74.4,70,70.4,"Perlu Pendampingan",74.4,70,67.6,70.36,"Sedang","Tinggi",70.59
+"S2590","P","VIII-3",100,7,"Ya","Ya",89.4,74.8,83.2,"Aman",89.4,74.8,84.8,83.18,"Sedang","Tinggi",83.045
+"S2591","L","VIII-3",99,3,"Tidak","Ya",73.6,74.6,72.3,"Perlu Pendampingan",73.6,74.6,69.6,72.3,"Rendah","Tinggi",72.525
+"S2592","P","VIII-3",96,9,"Tidak","Ya",79.6,73.4,77.7,"Aman",79.6,73.4,79.4,77.66,"Tinggi","Tinggi",77.515
+"S2593","L","VIII-3",97,8,"Tidak","Ya",84.4,81,79.7,"Aman",84.4,81,75.2,79.7,"Sedang","Tinggi",80.075
+"S2594","P","VIII-3",88,11,"Ya","Ya",92.6,86.8,87.3,"Aman",92.6,86.8,83.8,87.34,"Tinggi","Sedang",87.635
+"S2595","P","VIII-3",85,6,"Tidak","Ya",77.8,74.8,74.5,"Perlu Pendampingan",77.8,74.8,71.8,74.5,"Sedang","Sedang",74.725
+"S2596","P","VIII-3",85,3,"Tidak","Tidak",76.8,79,74.7,"Aman",76.8,79,70,74.74,"Rendah","Sedang",75.135
+"S2597","P","VIII-3",91,14,"Tidak","Tidak",84.6,83.8,82.5,"Aman",84.6,83.8,80,82.52,"Tinggi","Tinggi",82.73
+"S2598","L","VIII-3",99,5,"Ya","Ya",91.8,91.6,90.9,"Aman",91.8,91.6,89.8,90.94,"Sedang","Tinggi",91.035
+"S2599","P","VIII-3",86,3,"Tidak","Ya",79.8,75.2,76.3,"Aman",79.8,75.2,74.6,76.34,"Rendah","Sedang",76.485
+"S2600","P","VIII-3",93,6,"Tidak","Ya",84.8,77.8,79.6,"Aman",84.8,77.8,77,79.58,"Sedang","Tinggi",79.795
+"S2601","P","VIII-3",83,4,"Ya","Ya",84.4,81.4,82.4,"Aman",84.4,81.4,81.6,82.38,"Rendah","Sedang",82.445
+"S2602","P","VIII-3",83,5,"Tidak","Ya",72,63.8,67.1,"Perlu Pendampingan",72,63.8,66,67.14,"Sedang","Sedang",67.235
+"S2603","L","VIII-3",95,2,"Tidak","Ya",80.4,74,76.5,"Perlu Pendampingan",80.4,74,75.4,76.48,"Rendah","Tinggi",76.57
+"S2604","L","VIII-3",86,3,"Tidak","Ya",73.6,70,70.4,"Perlu Pendampingan",73.6,70,68.4,70.44,"Rendah","Sedang",70.61
+"S2605","P","VIII-3",86,10,"Tidak","Ya",76.2,78,75.3,"Aman",76.2,78,72.6,75.3,"Tinggi","Sedang",75.525
+"S2606","P","VIII-3",100,7,"Tidak","Ya",80.6,74.2,76.4,"Aman",80.6,74.2,74.8,76.36,"Sedang","Tinggi",76.49
+"S2607","L","VIII-3",90,3,"Ya","Ya",89,81.8,82.3,"Aman",89,81.8,77.6,82.28,"Rendah","Tinggi",82.67
+"S2608","L","VIII-3",90,4,"Tidak","Ya",72.2,72.6,70.8,"Perlu Pendampingan",72.2,72.6,68.4,70.8,"Rendah","Tinggi",71
+"S2609","L","VIII-3",89,4,"Tidak","Tidak",76.2,66.2,72.3,"Perlu Pendampingan",76.2,66.2,74,72.32,"Rendah","Sedang",72.18
+"S2610","P","VIII-3",92,5,"Ya","Ya",84.8,78.2,79.3,"Aman",84.8,78.2,76,79.3,"Sedang","Tinggi",79.575
+"S2611","L","VIII-4",86,6,"Tidak","Ya",78.6,72.4,73.9,"Perlu Pendampingan",78.6,72.4,71.4,73.86,"Sedang","Sedang",74.065
+"S2612","L","VIII-4",90,13,"Tidak","Tidak",80.6,80.4,79.3,"Perlu Pendampingan",80.6,80.4,77.4,79.26,"Tinggi","Tinggi",79.415
+"S2613","L","VIII-4",97,9,"Tidak","Tidak",78.6,73.6,74,"Perlu Pendampingan",78.6,73.6,70.8,73.98,"Tinggi","Tinggi",74.245
+"S2614","P","VIII-4",88,7,"Tidak","Ya",82.2,73.4,76.8,"Aman",82.2,73.4,75.4,76.84,"Sedang","Sedang",76.96
+"S2615","P","VIII-4",76,5,"Tidak","Ya",74.8,73.8,72.3,"Aman",74.8,73.8,69.2,72.26,"Sedang","Sedang",72.515
+"S2616","P","VIII-4",86,2,"Tidak","Ya",80.6,68.8,73.7,"Aman",80.6,68.8,72.2,73.7,"Rendah","Sedang",73.825
+"S2617","L","VIII-4",95,5,"Tidak","Ya",83.4,80,80.2,"Perlu Pendampingan",83.4,80,78,80.22,"Sedang","Tinggi",80.405
+"S2618","P","VIII-4",97,4,"Tidak","Ya",84.4,76.8,78.8,"Aman",84.4,76.8,76,78.76,"Rendah","Tinggi",78.99
+"S2619","P","VIII-4",92,8,"Ya","Ya",78.2,80.8,77.5,"Aman",78.2,80.8,74.6,77.54,"Sedang","Tinggi",77.785
+"S2620","L","VIII-4",99,6,"Tidak","Tidak",79.6,78.4,77.7,"Aman",79.6,78.4,75.8,77.72,"Sedang","Tinggi",77.88
+"S2621","L","VIII-4",84,7,"Tidak","Ya",74.8,73.8,70.8,"Perlu Pendampingan",74.8,73.8,65.6,70.82,"Sedang","Sedang",71.255
+"S2622","P","VIII-4",98,18,"Ya","Ya",96.4,88.4,88.8,"Aman",96.4,88.4,83.4,88.8,"Tinggi","Tinggi",89.25
+"S2623","P","VIII-4",91,2,"Ya","Ya",84.4,80.2,79.7,"Aman",84.4,80.2,75.8,79.7,"Rendah","Tinggi",80.025
+"S2624","L","VIII-4",94,3,"Tidak","Ya",73.2,79.4,73.4,"Perlu Pendampingan",73.2,79.4,69,73.38,"Rendah","Tinggi",73.745
+"S2625","P","VIII-4",73,15,"Tidak","Ya",86.4,82.6,84.2,"Aman",86.4,82.6,83.8,84.22,"Tinggi","Rendah",84.255
+"S2626","P","VIII-4",95,4,"Tidak","Tidak",70.2,66,66.3,"Perlu Pendampingan",70.2,66,63.6,66.3,"Rendah","Tinggi",66.525
+"S2627","P","VIII-4",91,6,"Tidak","Tidak",74,67.4,70.5,"Perlu Pendampingan",74,67.4,70.2,70.5,"Sedang","Tinggi",70.525
+"S2628","L","VIII-4",100,6,"Ya","Tidak",83.6,71.2,77.9,"Aman",83.6,71.2,78.6,77.88,"Sedang","Tinggi",77.82
+"S2629","L","VIII-4",91,3,"Tidak","Ya",78.2,72.6,74.2,"Aman",78.2,72.6,72.4,74.2,"Rendah","Tinggi",74.35
+"S2630","L","VIII-4",84,1,"Ya","Tidak",76.8,68.4,71.2,"Perlu Pendampingan",76.8,68.4,69.2,71.24,"Rendah","Sedang",71.41
+"S2631","L","VIII-4",85,7,"Ya","Tidak",82.2,82,81.9,"Aman",82.2,82,81.6,81.9,"Sedang","Sedang",81.925
+"S2632","L","VIII-4",92,4,"Tidak","Ya",74.2,72,70.8,"Perlu Pendampingan",74.2,72,67.4,70.82,"Rendah","Tinggi",71.105
+"S2633","L","VIII-4",92,3,"Tidak","Ya",76.2,73.2,72.9,"Aman",76.2,73.2,70.2,72.9,"Rendah","Tinggi",73.125
+"S2634","L","VIII-4",86,6,"Ya","Ya",80.4,69,72.7,"Aman",80.4,69,69.8,72.74,"Sedang","Sedang",72.985
+"S2635","P","VIII-4",84,6,"Ya","Ya",77.8,71.2,72.7,"Aman",77.8,71.2,70,72.7,"Sedang","Sedang",72.925
+"S2636","P","VIII-4",99,5,"Tidak","Ya",81.8,74.6,74.8,"Aman",81.8,74.6,69.8,74.84,"Sedang","Tinggi",75.26
+"S2637","L","VIII-4",89,7,"Tidak","Ya",75.2,71.4,71.2,"Perlu Pendampingan",75.2,71.4,68,71.18,"Sedang","Sedang",71.445
+"S2638","L","VIII-4",90,7,"Ya","Ya",83.6,79,80.4,"Aman",83.6,79,79,80.38,"Sedang","Tinggi",80.495
+"S2639","P","VIII-4",87,4,"Tidak","Ya",80,75,73.7,"Aman",80,75,68,73.7,"Rendah","Sedang",74.175
+"S2640","P","VIII-4",98,5,"Tidak","Ya",87.2,90.4,87,"Aman",87.2,90.4,84.4,87.04,"Sedang","Tinggi",87.26
+"S2641","P","IX-1",97,8,"Tidak","Ya",90,89.4,87.8,"Aman",90,89.4,85,87.82,"Sedang","Tinggi",88.055
+"S2642","P","IX-1",84,2,"Tidak","Ya",67,63.8,65.9,"Perlu Pendampingan",67,63.8,66.6,65.88,"Rendah","Sedang",65.82
+"S2643","P","IX-1",90,4,"Ya","Ya",86,83.6,85,"Aman",86,83.6,85.2,84.96,"Rendah","Tinggi",84.94
+"S2644","P","IX-1",84,4,"Tidak","Ya",79,70.8,75.2,"Aman",79,70.8,75.6,75.18,"Rendah","Sedang",75.145
+"S2645","P","IX-1",100,4,"Tidak","Ya",90.2,78,83.7,"Aman",90.2,78,83,83.66,"Rendah","Tinggi",83.715
+"S2646","L","IX-1",93,16,"Tidak","Ya",86.6,87.6,85,"Aman",86.6,87.6,81.8,84.98,"Tinggi","Tinggi",85.245
+"S2647","P","IX-1",88,9,"Tidak","Ya",85.8,77.2,79.9,"Aman",85.8,77.2,77.4,79.86,"Tinggi","Sedang",80.065
+"S2648","L","IX-1",88,3,"Tidak","Ya",79.6,77,79.1,"Aman",79.6,77,80.2,79.06,"Rendah","Sedang",78.965
+"S2649","P","IX-1",93,3,"Tidak","Ya",88.8,86.6,83.9,"Aman",88.8,86.6,78.2,83.9,"Rendah","Tinggi",84.375
+"S2650","L","IX-1",89,7,"Ya","Tidak",76.2,73.4,75.9,"Perlu Pendampingan",76.2,73.4,77.6,75.92,"Sedang","Sedang",75.78
+"S2651","L","IX-1",99,3,"Tidak","Ya",79.8,75.6,77.8,"Perlu Pendampingan",79.8,75.6,78,77.82,"Rendah","Tinggi",77.805
+"S2652","L","IX-1",84,4,"Tidak","Ya",77,75,74.5,"Perlu Pendampingan",77,75,72.2,74.48,"Rendah","Sedang",74.67
+"S2653","L","IX-1",83,7,"Tidak","Tidak",81.4,84.8,80.5,"Aman",81.4,84.8,76.6,80.5,"Sedang","Sedang",80.825
+"S2654","P","IX-1",98,9,"Tidak","Ya",95.6,89.4,91.2,"Aman",95.6,89.4,89.2,91.18,"Tinggi","Tinggi",91.345
+"S2655","L","IX-1",87,6,"Tidak","Ya",75.8,64.8,70,"Perlu Pendampingan",75.8,64.8,69.6,70.02,"Sedang","Sedang",70.055
+"S2656","P","IX-1",99,4,"Ya","Ya",86.6,79.2,83.6,"Aman",86.6,79.2,84.6,83.58,"Rendah","Tinggi",83.495
+"S2657","L","IX-1",95,6,"Tidak","Ya",82.8,72.8,76.5,"Aman",82.8,72.8,74.6,76.52,"Sedang","Tinggi",76.68
+"S2658","L","IX-1",82,2,"Ya","Tidak",77.2,70.8,72.9,"Perlu Pendampingan",77.2,70.8,71.2,72.88,"Rendah","Sedang",73.02
+"S2659","L","IX-1",86,4,"Tidak","Ya",82.2,78.4,76,"Perlu Pendampingan",82.2,78.4,69.6,76.02,"Rendah","Sedang",76.555
+"S2660","P","IX-1",90,2,"Tidak","Ya",85.6,84.8,85.7,"Aman",85.6,84.8,86.4,85.68,"Rendah","Tinggi",85.62
+"S2661","L","IX-1",89,6,"Ya","Tidak",82.8,78,79.8,"Aman",82.8,78,78.8,79.76,"Sedang","Sedang",79.84
+"S2662","P","IX-1",92,6,"Tidak","Ya",80,74.2,75.8,"Perlu Pendampingan",80,74.2,73.8,75.78,"Sedang","Tinggi",75.945
+"S2663","P","IX-1",86,3,"Ya","Ya",75.4,73,75.6,"Perlu Pendampingan",75.4,73,77.8,75.64,"Rendah","Sedang",75.46
+"S2664","P","IX-1",89,9,"Ya","Tidak",84.4,79,82.5,"Aman",84.4,79,83.6,82.46,"Tinggi","Sedang",82.365
+"S2665","P","IX-1",96,9,"Ya","Tidak",83.8,86.6,83.3,"Aman",83.8,86.6,80.4,83.28,"Tinggi","Tinggi",83.52
+"S2666","P","IX-1",98,3,"Tidak","Tidak",83.8,79,79.9,"Aman",83.8,79,77.6,79.88,"Rendah","Tinggi",80.07
+"S2667","L","IX-1",85,9,"Tidak","Ya",87.4,81.2,84.2,"Aman",87.4,81.2,84,84.18,"Tinggi","Sedang",84.195
+"S2668","P","IX-1",89,9,"Tidak","Ya",79.6,74.6,78.1,"Aman",79.6,74.6,79.6,78.1,"Tinggi","Sedang",77.975
+"S2669","L","IX-1",89,4,"Ya","Tidak",82.6,73.2,76.7,"Aman",82.6,73.2,74.8,76.66,"Rendah","Sedang",76.815
+"S2670","L","IX-1",82,10,"Ya","Ya",89,82.2,81.8,"Aman",89,82.2,76,81.76,"Tinggi","Sedang",82.24
+"S2671","L","IX-2",96,7,"Tidak","Ya",86.2,89.6,85.4,"Aman",86.2,89.6,81.6,85.38,"Sedang","Tinggi",85.695
+"S2672","P","IX-2",93,17,"Tidak","Tidak",81,79.6,79.9,"Aman",81,79.6,79.4,79.94,"Tinggi","Tinggi",79.985
+"S2673","P","IX-2",93,3,"Tidak","Ya",76.6,73.4,73.5,"Perlu Pendampingan",76.6,73.4,71.2,73.48,"Rendah","Tinggi",73.67
+"S2674","P","IX-2",89,8,"Ya","Ya",80.4,70.8,73,"Aman",80.4,70.8,69.2,73.04,"Sedang","Sedang",73.36
+"S2675","P","IX-2",95,5,"Tidak","Ya",69.8,70.2,69.5,"Perlu Pendampingan",69.8,70.2,68.8,69.52,"Sedang","Tinggi",69.58
+"S2676","P","IX-2",96,5,"Ya","Tidak",83.4,81.4,82,"Aman",83.4,81.4,81.4,82,"Sedang","Tinggi",82.05
+"S2677","P","IX-2",97,11,"Ya","Ya",82,75.4,79.9,"Aman",82,75.4,81.8,79.94,"Tinggi","Tinggi",79.785
+"S2678","L","IX-2",89,8,"Tidak","Ya",82.2,79.2,81.5,"Aman",82.2,79.2,82.8,81.54,"Sedang","Sedang",81.435
+"S2679","P","IX-2",92,6,"Tidak","Ya",81.2,71.6,74.4,"Aman",81.2,71.6,71.4,74.4,"Sedang","Tinggi",74.65
+"S2680","P","IX-2",88,5,"Tidak","Ya",85,76.6,78.7,"Aman",85,76.6,75.6,78.72,"Sedang","Sedang",78.98
+"S2681","P","IX-2",88,4,"Ya","Ya",83,77,80.6,"Aman",83,77,81.6,80.64,"Rendah","Sedang",80.56
+"S2682","P","IX-2",96,3,"Tidak","Ya",82.2,80.2,79.4,"Aman",82.2,80.2,76.6,79.36,"Rendah","Tinggi",79.59
+"S2683","P","IX-2",90,3,"Ya","Tidak",86,79.2,81.4,"Aman",86,79.2,79.6,81.4,"Rendah","Tinggi",81.55
+"S2684","L","IX-2",89,2,"Tidak","Ya",74.6,63.6,67.9,"Perlu Pendampingan",74.6,63.6,66.2,67.94,"Rendah","Sedang",68.085
+"S2685","L","IX-2",94,4,"Tidak","Tidak",74,65.2,67.3,"Perlu Pendampingan",74,65.2,63.8,67.28,"Rendah","Tinggi",67.57
+"S2686","L","IX-2",94,10,"Tidak","Ya",81,82.4,78.7,"Aman",81,82.4,74.2,78.7,"Tinggi","Tinggi",79.075
+"S2687","L","IX-2",85,7,"Tidak","Ya",80.2,80.2,80.4,"Perlu Pendampingan",80.2,80.2,80.6,80.36,"Sedang","Sedang",80.34
+"S2688","L","IX-2",86,7,"Ya","Tidak",75,71.4,71.7,"Perlu Pendampingan",75,71.4,69.4,71.68,"Sedang","Sedang",71.87
+"S2689","L","IX-2",94,3,"Ya","Ya",86.2,85.8,82.2,"Aman",86.2,85.8,76.4,82.16,"Rendah","Tinggi",82.64
+"S2690","P","IX-2",93,10,"Tidak","Tidak",83.2,82.2,83,"Aman",83.2,82.2,83.4,82.98,"Tinggi","Tinggi",82.945
+"S2691","L","IX-2",89,4,"Ya","Ya",80.2,77.2,79.7,"Aman",80.2,77.2,81.2,79.7,"Rendah","Sedang",79.575
+"S2692","L","IX-2",97,5,"Tidak","Ya",85.6,83.2,81.2,"Aman",85.6,83.2,76.4,81.2,"Sedang","Tinggi",81.6
+"S2693","L","IX-2",89,3,"Ya","Ya",83.8,72.8,79.2,"Perlu Pendampingan",83.8,72.8,80.6,79.22,"Rendah","Sedang",79.105
+"S2694","L","IX-2",78,8,"Ya","Ya",81.8,77.4,78.8,"Perlu Pendampingan",81.8,77.4,77.6,78.8,"Sedang","Sedang",78.9
+"S2695","P","IX-2",85,1,"Tidak","Ya",69.6,65.2,66.5,"Perlu Pendampingan",69.6,65.2,65.2,66.52,"Rendah","Sedang",66.63
+"S2696","L","IX-2",81,4,"Tidak","Ya",79.4,75.8,75.7,"Perlu Pendampingan",79.4,75.8,72.8,75.68,"Rendah","Sedang",75.92
+"S2697","P","IX-2",97,3,"Ya","Ya",86.2,79.2,80.5,"Aman",86.2,79.2,77.2,80.5,"Rendah","Tinggi",80.775
+"S2698","L","IX-2",93,10,"Tidak","Ya",83.4,79.2,83.1,"Aman",83.4,79.2,85.8,83.1,"Tinggi","Tinggi",82.875
+"S2699","P","IX-2",91,9,"Tidak","Ya",78,76.2,73.9,"Aman",78,76.2,69.2,73.94,"Tinggi","Tinggi",74.335
+"S2700","L","IX-2",76,4,"Tidak","Ya",71.4,68,67.3,"Perlu Pendampingan",71.4,68,63.8,67.34,"Rendah","Sedang",67.635
+"S2701","L","IX-3",81,9,"Tidak","Tidak",80.8,79,76.7,"Aman",80.8,79,71.8,76.66,"Tinggi","Sedang",77.065
+"S2702","P","IX-3",89,5,"Ya","Tidak",77,70.4,71.9,"Perlu Pendampingan",77,70.4,69.2,71.9,"Sedang","Sedang",72.125
+"S2703","L","IX-3",79,3,"Ya","Ya",74.2,72,72,"Perlu Pendampingan",74.2,72,70.4,72.02,"Rendah","Sedang",72.155
+"S2704","L","IX-3",96,6,"Tidak","Ya",79.2,78.6,77.2,"Aman",79.2,78.6,74.6,77.18,"Sedang","Tinggi",77.395
+"S2705","L","IX-3",89,5,"Ya","Ya",82.6,77.8,78.6,"Aman",82.6,77.8,76.2,78.6,"Sedang","Sedang",78.8
+"S2706","P","IX-3",89,4,"Tidak","Ya",83.6,75.4,80,"Aman",83.6,75.4,80.8,80.02,"Rendah","Sedang",79.955
+"S2707","L","IX-3",90,2,"Tidak","Ya",79.8,75.4,78,"Aman",79.8,75.4,78.6,78,"Rendah","Tinggi",77.95
+"S2708","L","IX-3",84,4,"Tidak","Ya",72.2,69.6,68.4,"Perlu Pendampingan",72.2,69.6,64.6,68.38,"Rendah","Sedang",68.695
+"S2709","P","IX-3",84,5,"Ya","Ya",78,74.4,76.2,"Aman",78,74.4,76.2,76.2,"Sedang","Sedang",76.2
+"S2710","P","IX-3",79,2,"Ya","Ya",75.6,74.2,72.9,"Perlu Pendampingan",75.6,74.2,69.8,72.86,"Rendah","Sedang",73.115
+"S2711","L","IX-3",90,9,"Ya","Ya",88.2,82.2,85.4,"Aman",88.2,82.2,85.6,85.36,"Tinggi","Tinggi",85.34
+"S2712","L","IX-3",92,5,"Tidak","Ya",81.6,76.8,78.6,"Aman",81.6,76.8,77.8,78.64,"Sedang","Tinggi",78.71
+"S2713","L","IX-3",89,14,"Ya","Ya",93,92.6,92.8,"Aman",93,92.6,92.8,92.8,"Tinggi","Sedang",92.8
+"S2714","P","IX-3",88,2,"Ya","Tidak",80.2,77.8,78.5,"Aman",80.2,77.8,77.8,78.52,"Rendah","Sedang",78.58
+"S2715","L","IX-3",84,7,"Ya","Ya",70.4,73.2,70.3,"Perlu Pendampingan",70.4,73.2,68,70.28,"Sedang","Sedang",70.47
+"S2716","L","IX-3",92,7,"Tidak","Ya",79.6,79.6,79.9,"Aman",79.6,79.6,80.4,79.92,"Sedang","Tinggi",79.88
+"S2717","L","IX-3",75,6,"Tidak","Ya",72.4,74.4,73.2,"Aman",72.4,74.4,72.8,73.16,"Sedang","Sedang",73.19
+"S2718","L","IX-3",83,5,"Tidak","Ya",75.8,70.6,73.7,"Perlu Pendampingan",75.8,70.6,74.4,73.68,"Sedang","Sedang",73.62
+"S2719","P","IX-3",86,13,"Ya","Tidak",89,88,85.6,"Aman",89,88,81.2,85.58,"Tinggi","Sedang",85.945
+"S2720","P","IX-3",87,6,"Tidak","Tidak",73.6,73.4,72.6,"Perlu Pendampingan",73.6,73.4,71.2,72.58,"Sedang","Sedang",72.695
+"S2721","P","IX-3",91,2,"Tidak","Tidak",76.4,70.8,73.2,"Perlu Pendampingan",76.4,70.8,72.6,73.2,"Rendah","Tinggi",73.25
+"S2722","P","IX-3",89,6,"Tidak","Ya",70.4,68.8,68.2,"Perlu Pendampingan",70.4,68.8,66.2,68.24,"Sedang","Sedang",68.41
+"S2723","L","IX-3",91,7,"Tidak","Ya",77.2,78.2,74.2,"Perlu Pendampingan",77.2,78.2,69,74.22,"Sedang","Tinggi",74.655
+"S2724","L","IX-3",97,2,"Tidak","Ya",80.2,72.8,73.7,"Perlu Pendampingan",80.2,72.8,69.4,73.66,"Rendah","Tinggi",74.015
+"S2725","L","IX-3",98,3,"Tidak","Ya",82.2,69.4,74.3,"Aman",82.2,69.4,72,74.28,"Rendah","Tinggi",74.47
+"S2726","L","IX-3",94,7,"Ya","Ya",77.2,68,73.6,"Perlu Pendampingan",77.2,68,75,73.56,"Sedang","Tinggi",73.44
+"S2727","L","IX-3",97,4,"Tidak","Ya",82,81.2,79.7,"Aman",82,81.2,76.8,79.68,"Rendah","Tinggi",79.92
+"S2728","P","IX-3",100,6,"Ya","Ya",91,90,90.8,"Aman",91,90,91.2,90.78,"Sedang","Tinggi",90.745
+"S2729","L","IX-3",92,3,"Tidak","Ya",78.8,69,73.3,"Perlu Pendampingan",78.8,69,72.4,73.3,"Rendah","Tinggi",73.375
+"S2730","L","IX-3",82,3,"Tidak","Ya",80.4,80.2,77.1,"Perlu Pendampingan",80.4,80.2,72.2,77.06,"Rendah","Sedang",77.465
+"S2731","L","IX-4",96,10,"Tidak","Tidak",79.2,69.6,74.2,"Perlu Pendampingan",79.2,69.6,74,74.24,"Tinggi","Tinggi",74.26
+"S2732","L","IX-4",84,10,"Ya","Ya",76.2,73.6,75.7,"Perlu Pendampingan",76.2,73.6,77,75.74,"Tinggi","Sedang",75.635
+"S2733","P","IX-4",100,13,"Tidak","Ya",94,87.6,91.4,"Aman",94,87.6,92.4,91.44,"Tinggi","Tinggi",91.36
+"S2734","P","IX-4",100,4,"Ya","Ya",85,81.6,82.1,"Aman",85,81.6,80.4,82.14,"Rendah","Tinggi",82.285
+"S2735","P","IX-4",87,12,"Ya","Ya",88.2,79.6,81.9,"Aman",88.2,79.6,78.8,81.86,"Tinggi","Sedang",82.115
+"S2736","L","IX-4",83,2,"Ya","Ya",86.8,88.4,83.8,"Aman",86.8,88.4,78,83.76,"Rendah","Sedang",84.24
+"S2737","P","IX-4",86,10,"Tidak","Ya",82.2,82.2,78,"Aman",82.2,82.2,71.8,78.04,"Tinggi","Sedang",78.56
+"S2738","L","IX-4",90,9,"Ya","Ya",80.6,86.4,81.4,"Aman",80.6,86.4,78.2,81.38,"Tinggi","Tinggi",81.645
+"S2739","P","IX-4",98,2,"Tidak","Ya",83.2,74.2,79,"Perlu Pendampingan",83.2,74.2,79.4,78.98,"Rendah","Tinggi",78.945
+"S2740","L","IX-4",83,6,"Tidak","Ya",82.6,82.4,81.5,"Aman",82.6,82.4,80,81.5,"Sedang","Sedang",81.625
+"S2741","L","IX-4",95,2,"Ya","Ya",87,79.4,82.2,"Aman",87,79.4,80.8,82.24,"Rendah","Tinggi",82.36
+"S2742","L","IX-4",78,3,"Tidak","Tidak",71.4,65.2,65.8,"Perlu Pendampingan",71.4,65.2,62,65.78,"Rendah","Sedang",66.095
+"S2743","L","IX-4",97,9,"Tidak","Tidak",81.2,76,77.5,"Perlu Pendampingan",81.2,76,75.8,77.48,"Tinggi","Tinggi",77.62
+"S2744","L","IX-4",90,11,"Tidak","Ya",87.8,78.8,81.4,"Aman",87.8,78.8,78.6,81.42,"Tinggi","Tinggi",81.655
+"S2745","L","IX-4",91,6,"Ya","Ya",84.6,78.8,80.5,"Aman",84.6,78.8,78.8,80.54,"Sedang","Tinggi",80.685
+"S2746","P","IX-4",89,6,"Tidak","Ya",81,80,81.7,"Aman",81,80,83.4,81.66,"Sedang","Sedang",81.515
+"S2747","P","IX-4",96,11,"Tidak","Ya",92.2,82,86.3,"Aman",92.2,82,85.2,86.34,"Tinggi","Tinggi",86.435
+"S2748","P","IX-4",92,8,"Tidak","Ya",83.8,79.4,79.8,"Aman",83.8,79.4,77,79.76,"Sedang","Tinggi",79.99
+"S2749","L","IX-4",100,2,"Ya","Ya",83.4,83,82.9,"Aman",83.4,83,82.4,82.88,"Rendah","Tinggi",82.92
+"S2750","P","IX-4",79,9,"Tidak","Tidak",78.4,74.2,77.2,"Aman",78.4,74.2,78.6,77.22,"Tinggi","Sedang",77.105
+"S2751","P","IX-4",85,4,"Tidak","Ya",70.2,70.2,70.8,"Perlu Pendampingan",70.2,70.2,71.6,70.76,"Rendah","Sedang",70.69
+"S2752","L","IX-4",82,25,"Tidak","Tidak",82.2,73,78.9,"Aman",82.2,73,80.8,78.88,"Tinggi","Sedang",78.72
+"S2753","P","IX-4",94,3,"Tidak","Ya",77.8,77.8,77.6,"Aman",77.8,77.8,77.4,77.64,"Rendah","Tinggi",77.66
+"S2754","P","IX-4",80,4,"Tidak","Ya",75,71.6,68.6,"Perlu Pendampingan",75,71.6,61.6,68.62,"Rendah","Sedang",69.205
+"S2755","L","IX-4",100,2,"Tidak","Ya",77.4,66.6,71.7,"Perlu Pendampingan",77.4,66.6,71.2,71.68,"Rendah","Tinggi",71.72
+"S2756","L","IX-4",91,4,"Tidak","Ya",85.2,79.8,80.7,"Aman",85.2,79.8,78,80.7,"Rendah","Tinggi",80.925
+"S2757","L","IX-4",97,6,"Ya","Ya",87.6,78.8,83.8,"Aman",87.6,78.8,84.6,83.76,"Sedang","Tinggi",83.69
+"S2758","P","IX-4",84,5,"Tidak","Ya",80,84.4,80.6,"Aman",80,84.4,78.2,80.6,"Sedang","Sedang",80.8
+"S2759","P","IX-4",91,3,"Ya","Ya",82.4,81,79,"Aman",82.4,81,75,79.02,"Rendah","Tinggi",79.355
+"S2760","L","IX-4",94,3,"Ya","Tidak",78.6,79.6,78.9,"Aman",78.6,79.6,78.6,78.9,"Rendah","Tinggi",78.925
